@@ -65,3 +65,74 @@ The dashboard helps organizations understand trends, identify opportunities, and
 ---
 
 # 🏗️ Project Structure
+
+```text
+AI-Business-Analytics-Workspace
+│
+├── index.html              # Main dashboard page
+├── styles.css              # Dashboard styling
+├── app.js                  # Application logic
+│
+├── dashboard.png           # Dashboard screenshot
+├── growth.png              # Growth analytics screenshot
+├── Forecast.png            # Forecast visualization
+│
+├── project.json            # Project configuration
+├── context.json            # Context data
+├── canvas-registry.json    # Canvas configuration
+│
+└── README.md               # Documentation
+```
+
+---
+
+# 📊 Dashboard Modules
+
+| Module | Purpose |
+|--------|---------|
+| Business Overview | Provides summary of business performance |
+| KPI Tracking | Tracks important business metrics |
+| Growth Analytics | Shows historical growth patterns |
+| Forecasting | Predicts future business trends |
+| AI Recommendations | Provides insights for decision-making |
+
+---
+
+# 🎯 Objectives
+
+- Build an AI-powered business analytics platform
+- Help businesses monitor performance efficiently
+- Provide predictive insights for better planning
+- Visualize complex business data clearly
+- Support data-driven decision making
+
+---
+
+# ⚙️ Installation & Setup
+
+### Clone the repository
+
+```bash
+git clone https://github.com/tejaswini-n-cse/AI-Business-Analytics-Workspace.git
+Navigate to project folder
+cd AI-Business-Analytics-Workspace
+Run the project
+
+Open:
+
+index.html
+
+in your browser.
+
+📌 Future Enhancements
+Enhancement	Description
+Machine Learning Models	Add advanced prediction models
+Real-time Data Integration	Connect live business databases
+User Authentication	Add secure user access
+Automated Reports	Generate AI-based business reports
+Cloud Deployment	Deploy dashboard online
+👩‍💻 Author
+
+Tejaswini N
+
+GitHub: tejaswini-n-cse
