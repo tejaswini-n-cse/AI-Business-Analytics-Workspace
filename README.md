@@ -108,31 +108,5 @@ AI-Business-Analytics-Workspace
 
 ---
 
-# ⚙️ Installation & Setup
 
-### Clone the repository
 
-```bash
-git clone https://github.com/tejaswini-n-cse/AI-Business-Analytics-Workspace.git
-Navigate to project folder
-cd AI-Business-Analytics-Workspace
-Run the project
-
-Open:
-
-index.html
-
-in your browser.
-
-📌 Future Enhancements
-Enhancement	Description
-Machine Learning Models	Add advanced prediction models
-Real-time Data Integration	Connect live business databases
-User Authentication	Add secure user access
-Automated Reports	Generate AI-based business reports
-Cloud Deployment	Deploy dashboard online
-👩‍💻 Author
-
-Tejaswini N
-
-GitHub: tejaswini-n-cse
